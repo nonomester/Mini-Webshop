@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Webshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">Mini Webshop</h1>
+
+        <nav id="categoryMenu">
+            <button class="category-btn active" data-category="all">
+                Összes
+            </button>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Keresés...">
+            <button id="searchBtn">Keresés</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h2>Üdvözöl a Mini Webshop!</h2>
+            <p>Válogass termékeink közül.</p>
+        </section>
+
+        <section id="products" class="products"></section>
+
+    </main>
+
+    <footer>
+        <p>Készítette: Jencsik Norbert</p>
+        <p>© Minden jog fenntartva</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
